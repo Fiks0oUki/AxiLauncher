@@ -1,3 +1,15 @@
+⚠️ IMPORTANT NOTICE
+1. AI-Assisted Development:
+Please be aware that the code for this launcher was written with the help of Artificial Intelligence (AI).
+
+2. Ely.by Authorization Method:
+Currently, the Ely.by login requires you to enter your username and password directly inside the launcher's interface.
+
+3. Future Security Update:
+HOWEVER, this method will be removed soon. I am actively working on replacing it with a secure OAuth2 authorization flow (via your web browser). Please note that your credentials are not stored locally on your device.
+
+
+
 # AxiLauncher
 
 **AxiLauncher** — десктопный лаунчер для Minecraft с современным интерфейсом и встроенным обходом сетевых ограничений при скачивании файлов игры.
