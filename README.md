@@ -19,7 +19,7 @@ HOWEVER, this method will be removed soon. I am actively working on replacing it
 ## Основные возможности
 
 - **Интерфейс и темы:** Две базовые темы (светлая и монохромная Noir), а также сезонные темы оформления.
-- **Авторизация Ely.by:** OAuth-авторизация напрямую через серверы Ely.by без сохранения учетных данных внутри лаунчера.
+- **Авторизация Ely.by:** Aвторизация через Ely.by без сохранения учетных данных внутри лаунчера (в будущем уберу окно ввода логина и паролья).
 - **Безопасность:** Использование стандартов изоляции Electron (`contextIsolation`, `sandbox`, `CSP`).
 - **Обход сетевых ограничений:** Автоматическое переключение на зеркала (BMCLAPI, FastMinecraftMirror) при загрузке клиента, библиотек и ассетов для предотвращения ошибок `fetch failed`.
 - **Интеграция с Modrinth:** Поиск и установка модов, шейдеров и ресурспаков с автоматической фильтрацией под версию и загрузчик выбранной сборки.
@@ -67,7 +67,7 @@ HOWEVER, this method will be removed soon. I am actively working on replacing it
 ## Key Features
 
 - **Interface & Themes:** Two base themes (Light and monochrome Noir), along with seasonal themes.
-- **Ely.by Authentication:** Direct OAuth authentication via Ely.by servers without storing user credentials inside the launcher.
+- **Ely.by authorization:** Authorization via Ely.by without storing credentials within the launcher (in the future, I will remove the login and password entry window)
 - **Security:** Implements standard Electron isolation features (`contextIsolation`, `sandbox`, `CSP`).
 - **Network Bypass:** Automatic fallback to mirrors (BMCLAPI, FastMinecraftMirror) when downloading the client, libraries, and assets to prevent `fetch failed` errors.
 - **Modrinth Integration:** Search and install mods, shaders, and resource packs with automatic filtering based on the selected instance's version and mod loader.
