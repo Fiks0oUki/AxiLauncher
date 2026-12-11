@@ -92,5 +92,5 @@
 
 ## Feedback
 
-You can report bugs or suggest improvements in the **Issues** section of this repository or contact me directly on Discord / Telegram: `@your_username`.
+
 
