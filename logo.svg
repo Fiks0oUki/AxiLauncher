@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="currentColor" role="img" aria-label="AxiLauncher">
+  <path d="M32 14 C41 14 48 19 48 30 C48 40 41 48 32 48 C23 48 16 40 16 30 C16 19 23 14 32 14 Z" />
+  <path d="M19 23 C14 20 10 16 5 12 C7 18 11 23 19 26 Z" />
+  <path d="M17 30 C12 29 7 28 3 29 C7 31 12 33 17 33 Z" />
+  <path d="M19 37 C14 40 10 44 5 48 C7 42 11 37 19 34 Z" />
+  <path d="M45 23 C50 20 54 16 59 12 C57 18 53 23 45 26 Z" />
+  <path d="M47 30 C52 29 57 28 61 29 C57 31 52 33 47 33 Z" />
+  <path d="M45 37 C50 40 54 44 59 48 C57 42 53 37 45 34 Z" />
+</svg>
