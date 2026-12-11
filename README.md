@@ -101,8 +101,3 @@ HOWEVER, this method will be removed soon. I am actively working on replacing it
 - [ ] CurseForge API integration
 - [ ] Microsoft authentication
 - [ ] Modpack update manager
-
-## Feedback
-
-
-
